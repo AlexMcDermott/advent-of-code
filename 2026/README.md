@@ -10,9 +10,9 @@ This year I'm trying out Deno.
 
 ## Running
 
-Inputs aren't committed to the repo so you'll need to source them: save each day's input as `day-<day>/input.txt`.
+Inputs aren't committed to the repo so you'll need to source them. Save each day's input as `<day>/input.txt`.
 
 ```sh
 direnv reload
-deno run -R day-<day>/main.ts
+deno run -R <day>/main.ts
 ```
