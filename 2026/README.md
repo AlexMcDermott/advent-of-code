@@ -14,5 +14,5 @@ Inputs aren't committed to the repo so you'll need to source them: save each day
 
 ```sh
 direnv reload
-deno run -R day-<day>/part<part>.ts
+deno run -R day-<day>/main.ts
 ```
