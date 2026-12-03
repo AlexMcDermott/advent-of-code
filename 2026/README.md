@@ -16,3 +16,11 @@ Inputs aren't committed to the repo so you'll need to source them. Save each day
 direnv reload
 deno run -R <day>/main.ts
 ```
+
+## Tests
+
+This command will run all `*_test.ts` files for the specified day.
+
+```sh
+deno test <day> --watch
+```
